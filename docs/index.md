@@ -17,7 +17,7 @@ Join us for the largest gathering of Python developers within the great state of
 
     ---
 
-    PyTexas wouldn't be possible without our sponsors. Prospectus coming soon!
+    PyTexas wouldn't be possible without our sponsors. Check out our [Prospectus](sponsors/sponsor-us.md) and sponsor PyTexas today.
 
     [:octicons-arrow-right-24: Join the Sponsors Mailing List](https://mailchi.mp/fc46f2d077fe/pytexas-sponsors)
 
@@ -25,17 +25,17 @@ Join us for the largest gathering of Python developers within the great state of
 
     ---
 
-    Early bird tickets will go on sale in Fall 2026! Check back later for more information.
+    Early bird tickets are on sale now!
 
-    [:octicons-arrow-right-24: Subscribe to our mailing list to get notified](https://mailchi.mp/035388afb48a/pytexas-community)
+    [:octicons-arrow-right-24: Purchase your ticket](https://pretix.eu/pytexas/2027/)
 
 -   :fontawesome-solid-microphone-lines:{ .lg .middle} __Speak__
 
     ---
 
-    Our Call for Proposals (CFP) is open for talks, 3-hour tutorials, and the Python Community Leadership Summit! **Submissions close December 11, 2026 at 11:59pm CST.**
+    Our Call for Proposals has closed. We're reviewing submissions now, and speakers will be announced once that's done. Tutorials will be announced in 2027!
 
-    [:octicons-arrow-right-24: Submit to the CFP](https://pretalx.com/pytexas-2027/)
+    [:octicons-arrow-right-24: Subscribe for speaker announcements](https://mailchi.mp/035388afb48a/pytexas-community)
 
 -   :fontawesome-solid-scale-balanced:{ .lg .middle} __Code of Conduct__
 

@@ -5,6 +5,11 @@ description: Instructions for attending the PyTexas Conference virtually.
 
 Thank you for attending the PyTexas Conference Virtually! 
 
+Virtual tickets cover the main conference days, Saturday and Sunday, April 17 - 18.
+Tutorials will not be streamed.
+
+[Purchase a Virtual Ticket](https://pretix.eu/pytexas/2027/){ .md-button .pytx-button--primary }
+
 The virtual conference portion will be held in the [PyTexas Discord Server](https://discord.gg/pytexas)
 
 

@@ -5,6 +5,17 @@ description: Get your ticket today!
 
 # Attend PyTexas
 
+## Tickets
+
+Early bird tickets for PyTexas 2027 are on sale now!
+
+Your ticket covers the main conference days, Saturday and Sunday, April 17 - 18.
+Tutorials on Friday, April 16 are an add-on: pick a "Tutorials bundle" ticket, or add tutorials to your main conference ticket.
+
+[Purchase Early Bird Tickets](https://pretix.eu/pytexas/2027/){ .md-button .pytx-button--primary }
+
+Can't afford a ticket? Take a look at our [Opportunity Grants](grants.md).
+
 ## Venue
 
 PyTexas 2027 is being held at the [Austin Central Public Library](http://library.austintexas.gov/central-library) in

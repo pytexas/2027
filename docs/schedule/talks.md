@@ -1,6 +1,6 @@
 ---
 title: Accepted Talks
-description: Accepted talks will be announced once the CFP closes.
+description: Accepted talks will be announced once the CFP process is complete.
 ---
 
 # Accepted Talks
