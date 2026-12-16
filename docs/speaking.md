@@ -1,6 +1,6 @@
 ---
 title: Speaking at PyTexas
-description: Our CFP is open through December 11, 2026. Submit your proposal today!
+description: The PyTexas 2027 CFP closed on December 11, 2026. Submissions are under review.
 ---
 
 ## Conference format
@@ -11,15 +11,17 @@ All speakers give their presentations live and in person; we are not supporting 
 **New this year:**
 
 * PyTexas is teaming up with [Black Python Devs](https://blackpythondevs.com/index.html) to co-host a [Python Community Leadership Summit](https://blackpythondevs.org/events/python-community-leadership-summit-2027-at-pytexas/) on April 16, the first day of the conference.
-* For the last few years, we've hosted tutorials from invited speakers. This year, **you** can submit a tutorial to PyTexas! Tutorials are 3 hours long, and tutorial presenters will receive a $500 honorarium for their presentation.
+* For the last few years, we've hosted tutorials from invited speakers. This year, we opened tutorials to everyone through the CFP! Tutorials are 3 hours long, and tutorial presenters will receive a $500 honorarium for their presentation.
 
 ## Call for proposals
 
-* The Call For Proposals (CFP) opened **October 1, 2026** and runs through **December 11, 2026 at 11:59pm CST**
-* Looking for guidance on how to write a CFP? Check out [this blog](https://mason.dev/blog/how-i-write-conference-talk-proposals)!
-* When you're ready, submit your proposal [here](https://pretalx.com/pytexas-2027/)
+**The PyTexas 2027 Call For Proposals (CFP) closed on December 11, 2026.**
+Thank you to everyone who submitted!
 
-One CFP covers three different tracks, so read carefully to ensure you submit the appropriate information:
+* We're reviewing submissions now. [Subscribe to our mailing list](https://mailchi.mp/035388afb48a/pytexas-community) for speaker announcements. Tutorials will be announced in 2027.
+* Already submitted? You can view your proposal on [pretalx](https://pretalx.com/pytexas-2027/).
+
+The details below are from the 2027 CFP, which covered three tracks:
 
 | Track | When | Length | What it is |
 | -- | -- | :--: | -- |
@@ -27,11 +29,9 @@ One CFP covers three different tracks, so read carefully to ensure you submit th
 | [Tutorial](#tutorials) | Friday, April 16 | 3 hours | A hands-on session where attendees build something; presenters receive a $500 honorarium |
 | [Python Community Leadership Summit](#python-community-leadership-summit) | Friday, April 16 | 30 min | A session at the summit co-hosted with Black Python Devs |
 
-[Submit to the PyTexas 2027 CFP](https://pretalx.com/pytexas-2027/){ .md-button .pytx-button--primary }
-
 ## Not sure what to talk about?
 
-If you've got an idea for a talk, start working on it now. The deadline comes faster than you think.
+If you've got an idea for a future PyTexas talk, start working on it now. The next deadline comes faster than you think.
 
 Want to practice speaking in front of a friendly audience first? The **PyTexas Meetup** has an open CFP year-round, and it's a great way to test out your ideas and get feedback before the conference.
 
@@ -45,9 +45,6 @@ PyTexas does Q&A a little different.
 All questions, both for in-person and virtual attendees, are submitted via [slido](https://slido.com). 
 Users submit questions via a browser, allowing others to see and up vote their favorite questions.
 Questions are moderated by our team and asked on stage by our emcees. 
-
-If you have an idea for a presentation that doesn't fit the above guidelines, please submit it anyway. 
-If it's interesting enough, we'll arrange our program around it.
 
 ## Tutorials
 Tutorials are a 3 hour long, hands on format where attendees will bring their laptops and build something.
@@ -64,8 +61,6 @@ We will work with you to communicate with attendees.
 
 We are open to tutorials on nearly any topic, but if you want to give a tutorial and don't have an idea, reach out to the organizers at [program@pytexas.org](mailto:program@pytexas.org) and we'll be happy to give you a suggestion.
 
-Submit a tutorial by choosing the **PyTexas Tutorial Talk** option in the CFP.
-
 ## Python Community Leadership Summit
 PyTexas is proud to co-host the Black Python Devs Leadership Summit 2027, a single-day workshop on April 16, 2027 at the Austin Central Library, where leaders in the Python community connect, grow, and learn with one another.
 
@@ -73,7 +68,6 @@ PyTexas is proud to co-host the Black Python Devs Leadership Summit 2027, a sing
 
 The summit is produced by Black Python Devs and is a public event held under both the [Black Python Devs Code of Conduct](https://blackpythondevs.org/code-of-conduct/) and the [PyTexas Code of Conduct](about.md#code-of-conduct).
 
-**Want to speak at the summit?** Select the **Python Community Leadership Summit 2027** option in the CFP.
 Registration, speakers, sponsorship, and the schedule will be announced on the [summit page](https://blackpythondevs.org/events/python-community-leadership-summit-2027-at-pytexas/).
 
 To help fund the summit and initiatives like it, [support Black Python Devs](https://blackpythondevs.org/support/).
