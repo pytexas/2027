@@ -48,10 +48,9 @@ docs/stylesheets/extra.css ──────────┘
 
 ### Navigation Phasing
 
-Several nav sections in `mkdocs.yml` are commented out for later activation. The placeholder pages already exist — just uncomment when ready. `Speaking` is already live (CFP closed December 11, 2026; the page says so).
+Several nav sections in `mkdocs.yml` are commented out for later activation. The placeholder pages already exist — just uncomment when ready. `Speaking` is already live (CFP closed December 11, 2026; the page says so). Grant applications are open: the button in `docs/attend/grants.md` is live and closes 02/15/2027.
 
 - `Schedule` section — uncomment when schedule is published (populate `data/schedule.yaml`)
-- Grant application button in `docs/attend/grants.md` — the real 2027 form link is already in the commented-out button; uncomment it when applications open on 01/01/2027
 
 ### CI/CD Pipeline (GitHub Actions)
 
