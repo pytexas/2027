@@ -18,13 +18,11 @@ If you are facing a financial hardship, or would not be able to attend without a
 
 **Important dates:**
 
-* Applications will open 01/01/2027
+* Applications are open now
 * Applications will close 02/15/2027
 * Applications will be approved end of February 2027
 * Notifications will be sent out first week of March
 
 **Grant applications from participants from Texas and surrounding areas will be prioritized first.**
 
-<!-- This is the real 2027 application link, not a placeholder. It is only commented out until applications open. -->
-<!-- TODO: Uncomment the button when applications open on 01/01/2027 -->
-<!-- [Apply for a Grant](https://forms.gle/X2u8Z64yHSV9oUaSA){ .md-button .pytx-button--primary } -->
+[Apply for a Grant](https://forms.gle/w4sV36PsWnaRozn29){ .md-button .pytx-button--primary }
